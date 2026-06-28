@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<button onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<div class="container">
+
+    <h1>Student Profile</h1>
+
+    <h2 id="studentName">Student Info</h2>
+
+    <p>Age: 16</p>
+    <p>Grade: 10</p>
+
+    <p>Status: <span id="status">Active</span></p>
+
+    <input type="text" id="statusInput" placeholder="Update Status">
+    <button onclick="updateStatus()">Update Status</button>
+
+    <h3>Contact Info</h3>
+
+    <p id="contact"></p>
+
+    <button onclick="showEmail()">Show Email</button>
+    <button onclick="showPhone()">Show Phone</button>
+    <button onclick="hideContact()">Hide</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

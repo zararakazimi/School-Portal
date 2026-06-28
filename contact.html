@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<button onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<div class="container">
+
+    <h1>Contact School</h1>
+
+    <form id="contactForm">
+
+        <input type="text" id="cName" placeholder="Your Name">
+        <input type="email" id="cEmail" placeholder="Email">
+        <textarea id="cMessage" placeholder="Message"></textarea>
+
+        <button type="button" onclick="sendMessage()">Send Message</button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

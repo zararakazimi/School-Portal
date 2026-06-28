@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="renderCourses()">
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<button onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<div class="container">
+
+    <h1>Courses</h1>
+
+    <div id="coursesContainer"></div>
+
+    <h3>Add New Course</h3>
+
+    <input type="text" id="cName" placeholder="Course Name">
+    <input type="text" id="cInstructor" placeholder="Instructor">
+    <input type="text" id="cGrade" placeholder="Grade">
+    <input type="text" id="cDesc" placeholder="Description">
+
+    <button onclick="addCourse()">Add Course</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
